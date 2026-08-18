@@ -580,3 +580,41 @@ body.intro-done #intro{opacity:0;visibility:hidden;pointer-events:none;}
   .cta-strip{flex-direction:row;align-items:center;justify-content:space-between;padding:34px 34px;}
   .cta-strip .row{flex-direction:row;flex:none;}
 }
+
+/* ================= build-prompt pass ================= */
+/* Google review badge */
+.gbadge{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:999px;text-decoration:none;line-height:1;font-size:.84rem;font-weight:700;transition:transform .25s ease,box-shadow .25s ease}
+.gbadge:hover{transform:translateY(-2px)}
+.gb-g{width:17px;height:17px;flex:none}
+.gb-stars{display:inline-flex;gap:1px;color:#f2b134}
+.gb-stars svg{width:14px;height:14px}
+.gbadge--dark{background:rgba(20,18,16,.55);border:1px solid rgba(255,255,255,.28);color:#fff;backdrop-filter:blur(8px);margin-top:24px}
+.gbadge--light{background:#fff;border:1px solid rgba(20,18,16,.12);color:inherit;box-shadow:0 6px 20px rgba(20,18,16,.07)}
+.section-head .gbadge{margin-top:16px}
+
+/* Menu cards: uppercase label with icon above the name */
+.menu-label{display:inline-flex;align-items:center;gap:8px;font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:.7rem;color:#b4741c;margin-bottom:8px}
+.menu-label svg{width:16px;height:16px;flex:none}
+
+/* Contact: one card, map left at full height, actions right */
+.contact-lead{max-width:62ch;margin-bottom:30px;opacity:.85}
+.contact-card{display:grid;grid-template-columns:1.05fr .95fr;max-width:1120px;margin:0 auto;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;overflow:hidden}
+.contact-card__map{min-height:100%}
+.contact-card__map iframe{width:100%;height:100%;min-height:520px;border:0;display:block}
+.contact-card__body{padding:clamp(24px,3vw,38px);display:flex;flex-direction:column;justify-content:center}
+.contact-card__body .btn{margin-bottom:12px}
+.contact-card__body .info-list{margin-top:16px}
+.contact-card__body .socials{margin-top:20px}
+@media (max-width:900px){
+  .contact-card{grid-template-columns:1fr}
+  .contact-card__map{order:2}
+  .contact-card__map iframe{min-height:300px}
+  .contact-card__body{order:1}
+}
+@media (max-width:420px){ .gbadge{padding:9px 13px;font-size:.78rem} .gb-txt{display:none} }
+/* labels stack above their value (spans were inline) */
+.info-label{display:block}
+.info-val{display:block}
+.rev-score{display:flex;align-items:center;gap:11px}
+.rev-score .gb-g{width:22px;height:22px;flex:none}
+.rev-score p{margin:0;font-weight:600}
